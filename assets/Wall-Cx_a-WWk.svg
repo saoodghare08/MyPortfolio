@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#062c24"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wallBg)"/>
+  <circle cx="980" cy="180" r="250" fill="#10b981" opacity="0.14"/>
+  <circle cx="180" cy="760" r="240" fill="#22d3ee" opacity="0.1"/>
+
+  <!-- Card Shell -->
+  <rect x="90" y="90" width="1020" height="720" rx="28" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Top Header -->
+  <rect x="136" y="136" width="46" height="46" rx="12" fill="url(#emeraldGrad)"/>
+  <text x="159" y="168" text-anchor="middle" fill="#062c24" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900">W</text>
+  <text x="202" y="162" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">Wall</text>
+  <text x="202" y="186" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="0.5">Spend mindfully</text>
+
+  <rect x="856" y="142" width="208" height="40" rx="20" fill="#111c2d" stroke="#1e293b"/>
+  <text x="960" y="167" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">Bulk CSV Import</text>
+
+  <!-- Feature Cards Row -->
+  <rect x="136" y="220" width="290" height="136" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="166" y="262" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">ACCOUNTS</text>
+  <rect x="166" y="284" width="160" height="16" rx="8" fill="#334155"/>
+  <rect x="166" y="314" width="110" height="12" rx="6" fill="#1e293b"/>
+
+  <rect x="454" y="220" width="290" height="136" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="484" y="262" fill="#22d3ee" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">TRANSACTIONS</text>
+  <rect x="484" y="284" width="180" height="16" rx="8" fill="#334155"/>
+  <rect x="484" y="314" width="130" height="12" rx="6" fill="#1e293b"/>
+
+  <rect x="774" y="220" width="290" height="136" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="804" y="262" fill="#a78bfa" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">SUPABASE AUTH &amp; DB</text>
+  <rect x="804" y="284" width="170" height="16" rx="8" fill="#334155"/>
+  <rect x="804" y="314" width="120" height="12" rx="6" fill="#1e293b"/>
+
+  <!-- Spending Insights Chart Area -->
+  <rect x="136" y="384" width="580" height="380" rx="20" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="172" y="430" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Spending Insights</text>
+  <text x="172" y="456" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="14">Category trends &amp; visual analytics</text>
+
+  <path d="M 176 680 L 176 610 C 240 590, 280 630, 340 560 C 400 490, 450 550, 510 500 C 570 455, 620 490, 676 445 L 676 680 Z" fill="url(#chartFill)"/>
+  <path d="M 176 610 C 240 590, 280 630, 340 560 C 400 490, 450 550, 510 500 C 570 455, 620 490, 676 445" fill="none" stroke="url(#emeraldGrad)" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="#1e293b">
+    <rect x="190" y="706" width="58" height="10" rx="5"/>
+    <rect x="276" y="706" width="58" height="10" rx="5"/>
+    <rect x="362" y="706" width="58" height="10" rx="5"/>
+    <rect x="448" y="706" width="58" height="10" rx="5"/>
+    <rect x="534" y="706" width="58" height="10" rx="5"/>
+    <rect x="620" y="706" width="58" height="10" rx="5"/>
+  </g>
+
+  <!-- Recent Activity / Stack Panel -->
+  <rect x="744" y="384" width="320" height="380" rx="20" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="776" y="430" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Ledger &amp; Stack</text>
+
+  <rect x="776" y="464" width="256" height="52" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="802" cy="490" r="8" fill="#10b981"/>
+  <text x="822" y="495" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Next.js 16 · React 19</text>
+
+  <rect x="776" y="532" width="256" height="52" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="802" cy="558" r="8" fill="#22d3ee"/>
+  <text x="822" y="563" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">TypeScript</text>
+
+  <rect x="776" y="600" width="256" height="52" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="802" cy="626" r="8" fill="#34d399"/>
+  <text x="822" y="631" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Supabase Auth &amp; DB</text>
+
+  <rect x="776" y="668" width="256" height="52" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="802" cy="694" r="8" fill="#a78bfa"/>
+  <text x="822" y="699" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">CSV Import &amp; Charts</text>
+</svg>
