@@ -1,7 +1,8 @@
-import React, { useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 
-const MagneticButton = ({ children, className, onClick, ...props }) => {
+/* eslint-disable react/prop-types */
+const MagneticButton = ({ children, className, onClick, as = "div", ...props }) => {
     const ref = useRef(null);
     const [position, setPosition] = useState({ x: 0, y: 0 });
 
@@ -18,9 +19,10 @@ const MagneticButton = ({ children, className, onClick, ...props }) => {
     };
 
     const { x, y } = position;
+    const Component = motion[as] || motion.div;
 
     return (
-        <motion.button
+        <Component
             ref={ref}
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
@@ -31,7 +33,7 @@ const MagneticButton = ({ children, className, onClick, ...props }) => {
             {...props}
         >
             {children}
-        </motion.button>
+        </Component>
     );
 };
 

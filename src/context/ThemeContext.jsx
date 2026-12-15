@@ -21,12 +21,12 @@ const themes = {
         name: 'Classic Minimal',
         colors: {
             background: '255 255 255', // #ffffff
-            surface: '249 250 251',    // #f9fafb
-            primary: '0 0 0',          // #000000
-            secondary: '75 85 99',     // #4b5563
-            accent: '209 213 219',     // #d1d5db
-            text: '17 24 39',          // #111827
-            muted: '107 114 128'       // #6b7280
+            surface: '243 244 246',    // #f3f4f6
+            primary: '0 0 0',          // #000000 (21:1 with white)
+            secondary: '55 65 81',     // #374151 (10.3:1 on white)
+            accent: '55 65 81',        // #374151
+            text: '17 24 39',          // #111827 (17.7:1 on white)
+            muted: '63 72 86'          // #3f4856 (9.2:1 on white, 8.4:1 on surface)
         }
     },
     cream: {
@@ -34,11 +34,11 @@ const themes = {
         colors: {
             background: '255 255 240', // #FFFFF0
             surface: '255 255 255',    // #FFFFFF
-            primary: '20 184 166',     // #14b8a6
-            secondary: '249 115 22',   // #f97316
+            primary: '15 118 110',     // #0f766e (5.4:1 with white)
+            secondary: '194 65 12',    // #c2410c
             accent: '250 204 21',      // #facc15
-            text: '31 41 55',          // #1f2937
-            muted: '107 114 128'       // #6b7280
+            text: '17 24 39',          // #111827
+            muted: '63 72 86'          // #3f4856
         }
     },
     forest: {
@@ -92,13 +92,13 @@ const themes = {
     pastel: {
         name: 'Pastel Dream',
         colors: {
-            background: '255 250 250', // #ufffafa
+            background: '255 250 250', // #fffafa
             surface: '255 240 245',    // #fff0f5
-            primary: '244 114 182',    // #f472b6 (Pink)
-            secondary: '167 139 250',  // #a78bfa (Purple)
-            accent: '165 243 252',     // #a5f3fc (Cyan)
-            text: '71 85 105',         // #475569
-            muted: '148 163 184'       // #94a3b8
+            primary: '190 24 93',      // #be185d (6.3:1 with white)
+            secondary: '109 40 217',   // #6d28d9
+            accent: '14 116 144',      // #0e7490
+            text: '30 41 59',          // #1e293b
+            muted: '71 85 105'         // #475569 (7.3:1)
         }
     }
 };

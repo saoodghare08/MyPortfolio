@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1050" cy="140" r="240" fill="#6366f1" opacity="0.14"/>
+  <circle cx="140" cy="780" r="260" fill="#ec4899" opacity="0.12"/>
+
+  <!-- App Shell Window -->
+  <rect x="80" y="90" width="1040" height="720" rx="28" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="80" y="90" width="1040" height="58" rx="28" fill="#1e293b"/>
+  <rect x="80" y="122" width="1040" height="26" fill="#1e293b"/>
+  <circle cx="122" cy="119" r="7" fill="#ef4444"/>
+  <circle cx="146" cy="119" r="7" fill="#f59e0b"/>
+  <circle cx="170" cy="119" r="7" fill="#10b981"/>
+  <text x="210" y="125" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">MULTI-STORE OPERATIONS · GCC STOREFRONTS</text>
+
+  <!-- Sidebar -->
+  <rect x="104" y="172" width="210" height="614" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="124" y="200" width="170" height="42" rx="10" fill="url(#accent)" opacity="0.9"/>
+  <text x="144" y="227" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Orders</text>
+  <rect x="124" y="256" width="170" height="42" rx="10" fill="#1e293b"/>
+  <text x="144" y="283" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Catalogue</text>
+  <rect x="124" y="312" width="170" height="42" rx="10" fill="#1e293b"/>
+  <text x="144" y="339" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Operations</text>
+  <rect x="124" y="368" width="170" height="42" rx="10" fill="#1e293b"/>
+  <text x="144" y="395" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">GCC Markets</text>
+
+  <text x="128" y="458" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">STACK</text>
+  <text x="128" y="488" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">Next.js / React</text>
+  <text x="128" y="516" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">Laravel / PHP</text>
+  <text x="128" y="544" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">MySQL · Redis</text>
+
+  <!-- Main Workspace -->
+  <rect x="338" y="172" width="756" height="170" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="372" y="220" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">E-commerce Admin Panel</text>
+  <text x="372" y="254" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="17">Centralised orders, catalogue &amp; operations across regional GCC storefronts</text>
+
+  <!-- Region Pills -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">
+    <rect x="372" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="406" y="303" text-anchor="middle">UAE</text>
+    <rect x="450" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="484" y="303" text-anchor="middle">KSA</text>
+    <rect x="528" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="562" y="303" text-anchor="middle">BHR</text>
+    <rect x="606" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="640" y="303" text-anchor="middle">KWT</text>
+    <rect x="684" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="718" y="303" text-anchor="middle">OMN</text>
+    <rect x="762" y="282" width="68" height="32" rx="16" fill="#1e293b" stroke="#334155"/><text x="796" y="303" text-anchor="middle">QAT</text>
+  </g>
+
+  <!-- Integrations Grid -->
+  <text x="344" y="382" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">PAYMENT, ERP &amp; FULFILLMENT INTEGRATIONS</text>
+
+  <rect x="338" y="402" width="238" height="175" rx="18" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="364" y="428" width="44" height="8" rx="4" fill="#6366f1"/>
+  <text x="364" y="468" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Payments</text>
+  <text x="364" y="500" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">PayTabs</text>
+  <text x="364" y="526" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Tabby · Tamara</text>
+
+  <rect x="597" y="402" width="238" height="175" rx="18" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="623" y="428" width="44" height="8" rx="4" fill="#ec4899"/>
+  <text x="623" y="468" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">ERP Sync</text>
+  <text x="623" y="500" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">SmartView ERP</text>
+  <text x="623" y="526" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Catalogue &amp; Inventory</text>
+
+  <rect x="856" y="402" width="238" height="175" rx="18" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="882" y="428" width="44" height="8" rx="4" fill="#22d3ee"/>
+  <text x="882" y="468" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Logistics</text>
+  <text x="882" y="500" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">3PL Integrations</text>
+  <text x="882" y="526" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Order Dispatch</text>
+
+  <!-- Abstract Operations Table Rows -->
+  <rect x="338" y="600" width="756" height="186" rx="18" fill="#111827" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="368" y="630" width="180" height="12" rx="6" fill="#334155"/>
+  <rect x="572" y="630" width="120" height="12" rx="6" fill="#1e293b"/>
+  <rect x="720" y="630" width="140" height="12" rx="6" fill="#1e293b"/>
+  <rect x="960" y="624" width="100" height="24" rx="12" fill="#6366f1" opacity="0.25"/>
+
+  <rect x="368" y="678" width="210" height="12" rx="6" fill="#334155"/>
+  <rect x="602" y="678" width="110" height="12" rx="6" fill="#1e293b"/>
+  <rect x="740" y="678" width="130" height="12" rx="6" fill="#1e293b"/>
+  <rect x="960" y="672" width="100" height="24" rx="12" fill="#10b981" opacity="0.25"/>
+
+  <rect x="368" y="726" width="160" height="12" rx="6" fill="#334155"/>
+  <rect x="556" y="726" width="140" height="12" rx="6" fill="#1e293b"/>
+  <rect x="724" y="726" width="150" height="12" rx="6" fill="#1e293b"/>
+  <rect x="960" y="720" width="100" height="24" rx="12" fill="#ec4899" opacity="0.25"/>
+</svg>

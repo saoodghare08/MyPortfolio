@@ -1,25 +1,28 @@
 {
     "profile": {
         "name": "Saood Ghare",
-        "role": "Full Stack Web Developer",
-        "bio": "I build scalable, high-performance web applications with Next.js, React, and Laravel — turning complex business requirements into elegant digital experiences.",
+        "role": "Full Stack Developer",
+        "headline": "Full Stack Developer — e-commerce, payments & production systems across 6 GCC markets",
+        "subline": "Next.js · React · TypeScript · Laravel · Node.js · PostgreSQL/MySQL · Supabase. Based in the UAE for on-site roles, Mumbai for remote.",
+        "bio": "Full Stack Developer — e-commerce, payments & production systems across 6 GCC markets",
         "intro": [
-            "Full Stack Developer with a Mechanical Engineering background and 2.5+ years of experience building scalable web applications and e-commerce platforms. Specialized in React, Next.js, Node.js, Laravel, and cloud technologies, with a strong focus on performance, security, and API-driven architectures.",
-            "Currently working as a Full Stack Developer at Ahmed Al Maghribi Perfumes in Ajman, UAE, where I develop and maintain high-traffic e-commerce platforms, build complex API integrations, implement payment solutions including Tabby, Tamara, PayTabs, and PayFort, and work with AWS and Cloudways infrastructure.",
+            "Full Stack Developer with a Mechanical Engineering background and 2.5+ years of experience building scalable web applications and e-commerce platforms. Specialized in Next.js, React, TypeScript, Laravel, Node.js, PostgreSQL/MySQL, and Supabase, with a strong focus on performance, security, and API-driven architectures.",
+            "Currently working as a Full Stack Developer at Ahmed Al Maghribi Perfumes in Ajman, UAE, where I develop and maintain regional e-commerce platforms across 6 GCC markets, build complex API integrations, implement payment solutions including PayTabs, Tabby, and Tamara, and work with Cloudways infrastructure.",
             "Previously at AutomateBuddy Technologies, I worked extensively with React.js, Redux Toolkit, .NET Core, and PostgreSQL, building responsive enterprise interfaces and backend APIs while focusing on maintainability, security, and reliable data management.",
             "I enjoy turning complex business requirements into reliable, scalable solutions. From developing localized e-commerce experiences and cross-device cart systems to optimizing APIs, databases, and server performance, I focus on building products that are fast, secure, and practical."
         ],
         "quote": "Passionate about creating digital experiences that bridge the gap between aesthetics and functionality.",
         "skills": [
-            "JavaScript (ES6+)",
-            "React.js & Next.js",
-            "Node.js & Laravel",
-            "Spring Boot & .NET Core",
-            "SQL (MySQL, PostgreSQL)",
+            "Next.js & React",
+            "TypeScript & JavaScript (ES6+)",
+            "Laravel (PHP) & Node.js",
+            "PostgreSQL & MySQL",
+            "Supabase & Redis",
+            "PayTabs, Tabby & Tamara",
             "Tailwind CSS & GSAP",
             "Redux Toolkit",
+            ".NET Core & Spring Boot",
             "Git & DevOps",
-            "Java, C# & Laravel PHP",
             "Power BI"
         ],
         "contactMessage": "Whether you're looking to hire a developer for your team or need a freelance partner for your next project — I'd love to hear from you. Let's build something great together."
@@ -27,7 +30,7 @@
     "socials": [
         {
             "platform": "LinkedIn",
-            "url": "https://www.linkedin.com/in/saood-ghare",
+            "url": "https://www.linkedin.com/in/saood-ghare/",
             "color": "#0077b5"
         },
         {
@@ -42,71 +45,63 @@
         },
         {
             "platform": "Email",
-            "url": "mailto:saoodaslam4@gmail.com",
+            "url": "mailto:saoodghare8@gmail.com",
             "color": "#D44638"
         }
     ],
     "projects": [
         {
-            "title": "Ahmed Al Maghribi",
-            "link": "https://ae.ahmedalmaghribi.com/en",
-            "description": "Architected a multi-region headless e-commerce platform managing 6 country codebases. Engineered a persistent cross-device cart system, integrated fintech APIs (Tabby/Tamara), and built high-performance landing pages using Next.js 14 and GSAP animations.",
-            "imageKey": "Awfa",
-            "tags": [
-                "Next.js 14",
-                "GSAP",
-                "Headless CMS",
-                "Tabby/Tamara"
-            ]
-        },
-        {
             "title": "The Diet Cascade",
-            "link": "https://thedietcascade.com/",
-            "description": "Delivered a high-performance custom web solution for the healthcare sector. Achieved 100% Google Lighthouse scores for Performance and SEO by optimizing asset loading and server response times on Hostinger.",
+            "subtitle": "Healthcare platform (lead developer, freelance)",
+            "liveUrl": "https://thedietcascade.com",
+            "codeUrl": "https://github.com/saoodghare08/TDC",
+            "description": "Migrated a live nutrition practice to Next.js + Supabase: CMS, client portal, branded diet-plan PDF and invoice generation, Web Push reminder crons.",
             "imageKey": "TDC",
             "tags": [
-                "HTML/CSS",
-                "JavaScript",
-                "SEO",
-                "Hostinger"
+                "Next.js",
+                "TypeScript",
+                "Supabase/PostgreSQL",
+                "Tailwind CSS"
             ]
         },
         {
-            "title": "Sober Estate",
-            "link": "https://soberestate.net/",
-            "description": "A responsive real estate web platform developed with a focus on modern UI, property listings, search and filtering, project showcases, and lead-generation functionality. Built with scalable frontend architecture and API-driven functionality to deliver a fast and user-friendly experience across devices.",
-            "imageKey": "SoberEstate",
+            "title": "E-commerce Admin Panel",
+            "subtitle": "Multi-store operations",
+            "codeUrl": "https://github.com/saoodghare08/ecommerce-admin-panel",
+            "description": "Centralised admin for regional e-commerce storefronts: orders, catalogue and operations across GCC markets, built around payment and ERP integrations (PayTabs, Tabby, Tamara, SmartView ERP, 3PL).",
+            "imageKey": "EcommerceAdmin",
             "tags": [
-                "HTML/CSS",
-                "JavaScript",
-                "WordPress",
-                "SEO",
-                "Hostinger"
+                "Next.js/React",
+                "Laravel/PHP",
+                "MySQL",
+                "Redis"
             ]
         },
         {
-            "title": "City Prime Group",
-            "link": "https://cityprime.group/",
-            "description": "A modern corporate web platform developed for a diversified business group operating across real estate, hospitality, infrastructure development, and telecommunications. Built with a responsive interface, structured business-sector pages, project showcases, service sections, and lead-generation functionality, with a focus on performance, scalability, and a professional digital presence.",
-            "imageKey": "CityPrime",
+            "title": "We The Car Buyers",
+            "subtitle": "Platform migration",
+            "liveUrl": "https://wethecarbuyers.com/",
+            "codeUrl": "https://github.com/saoodghare08/we-the-car-buyers",
+            "description": "Migrated and rebuilt a car-buying platform's web experience and lead flow.",
+            "imageKey": "WeTheCarBuyers",
             "tags": [
-                "HTML/CSS",
-                "JavaScript",
-                "WordPress",
-                "SEO",
-                "Hostinger"
+                "React/Next.js",
+                "Backend APIs",
+                "MySQL"
             ]
         },
         {
-            "title": "Procon Media",
-            "link": "https://proconmedia.in/",
-            "description": "Developed a fully responsive digital agency interface using Tailwind CSS. Optimized the deployment pipeline via cPanel to ensure SSL compliance, fast rendering, and maximum search engine visibility for lead generation.",
-            "imageKey": "Procon",
+            "title": "Wall",
+            "subtitle": "Personal expense tracker",
+            "liveUrl": "https://wall-delta-neon.vercel.app",
+            "codeUrl": "https://github.com/saoodghare08/Wall",
+            "description": "\"Spend mindfully\": accounts, transactions, spending insights/charts, bulk CSV import, Supabase auth and database.",
+            "imageKey": "Wall",
             "tags": [
-                "Tailwind CSS",
-                "Responsive",
-                "cPanel",
-                "SEO"
+                "Next.js 16",
+                "React 19",
+                "TypeScript",
+                "Supabase"
             ]
         }
     ]
