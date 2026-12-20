@@ -40,8 +40,8 @@ function About() {
               <p className="font-medium opacity-95">Projects Completed</p>
             </div>
             <div>
-              <h3 className="text-4xl font-black mb-1">2.5+</h3>
-              <p className="font-medium opacity-95">Years of Experience</p>
+              <h3 className="text-4xl font-black mb-1">Since Jan 2024</h3>
+              <p className="font-medium opacity-95">Experience</p>
             </div>
             <div>
               <FaCoffee size={32} className="mb-2 opacity-85" />
